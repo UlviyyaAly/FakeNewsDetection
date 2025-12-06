@@ -1,0 +1,19 @@
+name: fakenews-gpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - tensorflow==2.12.0
+      - tensorflow-directml-plugin
+      - numpy==1.23.5            # <-- TF 2.12 tələbinə uyğundur (<1.24)
+      - pandas>=2.0.0
+      - scikit-learn>=1.3.0
+      - scipy==1.10.1
+      - joblib>=1.3.0
+      - gensim>=4.3.0
+      - regex>=2023.6.3
+      - Flask>=2.3.0
+      - tqdm>=4.66.0
